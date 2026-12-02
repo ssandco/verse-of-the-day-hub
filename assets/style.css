@@ -1,0 +1,20 @@
+*{box-sizing:border-box}body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif;margin:0;background:#fff;color:#222;line-height:1.65}
+a{color:#2563eb;text-decoration:none}a:hover{text-decoration:underline}
+header{background:#fff;border-bottom:1px solid #eee;position:sticky;top:0;z-index:10}
+.nav{max-width:860px;margin:0 auto;padding:14px 20px;display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.nav .brand{font-weight:800;font-size:19px;color:#111}
+.nav a{color:#444;font-size:15px}
+main{max-width:860px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:32px;line-height:1.25;margin:6px 0 14px}h2{font-size:23px;margin:34px 0 10px}h3{font-size:18px;margin:22px 0 8px}
+.card{background:#f8fafc;border:1px solid #e8eef4;border-radius:18px;padding:24px;margin:18px 0}
+.verse{font-size:22px;line-height:1.55;font-style:italic;color:#111}
+.ref{font-weight:700;margin-top:12px;color:#2563eb}
+.btn{display:inline-block;background:#2563eb;color:#fff!important;padding:13px 26px;border-radius:999px;font-weight:700;margin:6px 8px 6px 0}
+.btn.light{background:#eef2ff;color:#1e40af!important}
+.share a{display:inline-block;border:1px solid #ddd;border-radius:999px;padding:9px 18px;margin:5px 6px 5px 0;color:#333;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.topic-card{background:#f8fafc;border:1px solid #e8eef4;border-radius:16px;padding:18px}
+.topic-card h3{margin:0 0 6px}.topic-card p{margin:0;color:#555;font-size:14px}
+ul.tight li{margin:7px 0}footer{border-top:1px solid #eee;padding:26px 20px;text-align:center;color:#666;font-size:14px}
+footer a{color:#2563eb}.faq p{margin:4px 0 14px}.muted{color:#666;font-size:14px}
+input[type=search]{width:100%;padding:13px 18px;border:1px solid #ddd;border-radius:999px;font-size:16px}
