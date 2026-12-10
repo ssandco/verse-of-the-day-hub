@@ -18,3 +18,16 @@ h1{font-size:32px;line-height:1.25;margin:6px 0 14px}h2{font-size:23px;margin:34
 ul.tight li{margin:7px 0}footer{border-top:1px solid #eee;padding:26px 20px;text-align:center;color:#666;font-size:14px}
 footer a{color:#2563eb}.faq p{margin:4px 0 14px}.muted{color:#666;font-size:14px}
 input[type=search]{width:100%;padding:13px 18px;border:1px solid #ddd;border-radius:999px;font-size:16px}
+
+.scripture-card{background:#fff;border:2px solid #1e40af;border-radius:16px;padding:26px 26px 20px;margin:18px 0;page-break-inside:avoid}
+.scripture-card .verse{font-size:21px}
+.scripture-card .topic-label{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#2563eb;font-weight:800;margin:0 0 10px}
+button.btn{border:none;cursor:pointer;font-size:16px;font-family:inherit}
+@media print{
+header,.share,footer,.no-print{display:none!important}
+body{background:#fff}
+main{max-width:100%;padding:0}
+.scripture-card{border:1.5px solid #333;break-inside:avoid;margin:0 0 14px}
+.card{border:1px solid #ccc}
+a{color:#111;text-decoration:none}
+}
