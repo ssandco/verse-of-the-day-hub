@@ -31,3 +31,5 @@ main{max-width:100%;padding:0}
 .card{border:1px solid #ccc}
 a{color:#111;text-decoration:none}
 }
+
+.verse-image{margin:26px 0}.verse-image img{width:100%;height:auto;border-radius:16px;display:block}
